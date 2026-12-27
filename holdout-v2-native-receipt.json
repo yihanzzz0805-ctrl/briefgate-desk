@@ -1,0 +1,388 @@
+{
+  "runId": "spark-holdout-v2-2026-12-23T14-26-47-574Z",
+  "fixture": false,
+  "upstream_commit": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+  "operations": [
+    {
+      "result": {
+        "artifacts": [
+          "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runs\\spark-holdout-v2-2026-12-23T14-26-47-574Z"
+        ],
+        "case_count": 4,
+        "valid_extractions": 4,
+        "inferred_cases": 4,
+        "skipped_cases": 0
+      },
+      "receipt": {
+        "version": 1,
+        "inputs": [
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\data\\holdout.json",
+            "sha256": "6a7f1e40ee8f195082df7994b5b6bb942ca870ac74bebb0a134b3d7bb68592b3"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runtime\\downloads\\Spark-X2.6-1.7B-Q4_K_M.gguf",
+            "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runtime\\llama-runtime",
+            "files": {
+              "concrt140.dll": "8efda0374a4b4df975feeefbea3d86cafdd36802a0144c3d261295bd268071c7",
+              "dspark-q8-backbone-tensor-types.txt": "458e0e8547ea752bbf7719aeb51342b6a5c7b0782d3f7f1fc07588ec9cd26a8f",
+              "ggml-base.dll": "9a1ae436451972715db99be6877b07e751dc6d73b8a7cc44a491488e0a8361ac",
+              "ggml-cpu-alderlake.dll": "3ce160a65235991328eb8b7994d49c8a00693222be436100bfb5572c9525ebb7",
+              "ggml-cpu-cannonlake.dll": "8baa56707ff3fb728cbaf9c378498ec446386b030b3b1778379d271838ac2356",
+              "ggml-cpu-cascadelake.dll": "eaa175f64bfefd27fa3a2f65bc3eab807f85992df750b095cb3e17747a7160a8",
+              "ggml-cpu-haswell.dll": "d9c324298eedefd0c32a291280a076ea89b552b8b5bc05742e14527d2e28198f",
+              "ggml-cpu-icelake.dll": "751a4faecd1a2a473bbd4dabeadfb273bad1484f8211379f6230f3f1c3610bf4",
+              "ggml-cpu-sandybridge.dll": "2de92e1a56270b59329f6a61993dad1629fecda716f018db76216449226950f8",
+              "ggml-cpu-skylakex.dll": "ebb791ec5df41d27fb3dac823488ba7e1534365115aaa71340e00daad8b854d5",
+              "ggml-cpu-sse42.dll": "e2d716845b8e5a7bfa0a3bc8e52585d75580b0e57aa5a396ed1cc136f3da5c40",
+              "ggml-cpu-x64.dll": "97d737dcd4a0ce0827ff86c98de337b3c11082fc9ded6ca238232fddf0e2bc27",
+              "ggml-vulkan.dll": "03da4fd8b2b2d1d251c7e4aadff20b930005c7a744153629c30f90f3de227a6c",
+              "ggml.dll": "769de3fc99e94dc7ad24f577d9c745efec987d6b4838c55cecaa7a14329c9d1f",
+              "llama-common.dll": "5f39abbaa89d39b537d88c3eae19a3146921accbdd48e505d505602942728d5c",
+              "llama-quantize-impl.dll": "d47c8377f2948bae8a09fd2d941cbadabd2876c5d751cbfdc85b3a2be4b9bc36",
+              "llama-quantize.exe": "5f82e1d7ce113f973cc35be5b9adb8d8e2a2aef472d9c5e61c180a901bacd15d",
+              "llama-server-impl.dll": "4c9429d3d7c303645f3097553f4dae849f2386b3c5d89c81496d2eb57ef129f7",
+              "llama-server.exe": "d5a434cc7c65e2db207eacac2f4b890cc275617ca9909aa934544975fc8eebbc",
+              "llama.dll": "04e54578a151557be5a8b06d35040896f006195dccb4f71737b2e117a7505b71",
+              "msvcp140.dll": "59d325227321d52b9a523ea401ce6787a5d59f78229a0ff3a6f124e5d3445685",
+              "msvcp140_1.dll": "1c6522f4d005539109aa040f063659704bfda94a224142f50942573cfbcf7ec9",
+              "msvcp140_2.dll": "56318c983acc3914f8523be61f6b1f1c91e6c1ae4b6c531169882aa59baaec6b",
+              "msvcp140_atomic_wait.dll": "8b10c6bd4c3c427ce7c8be96ef0fef0f8187bc236962be62a03caef834b37dcd",
+              "msvcp140_codecvt_ids.dll": "695dbb4921cc1536429d238488cbee73581357a2fa05bb5c87b0f6ae48efcaca",
+              "mtmd.dll": "acf0466da4f8be646fd3b0043341cb389f9b696a5a0201a1bc359c56c02d02d1",
+              "runtime-manifest.json": "8eef593880f6fd7b18523e2bbd5d7c1b2e99c20fb0157a3a51df0dec6d053304",
+              "vccorlib140.dll": "d247b63cf9b93a5769b5ac205e10fe29029c8ddce1b800159dc6061a36a1c149",
+              "vcomp140.dll": "294397f642d824a97de354aa625f993a97f34d729eca1bde56d5a897ae574888",
+              "vcruntime140.dll": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+              "vcruntime140_1.dll": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63",
+              "vcruntime140_threads.dll": "44a0a0b925242699f2b31bf40a43b54ab3513584dfe7869521d1983e40ea1f06"
+            }
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\src",
+            "files": {
+              "infer_local.py": "e348acc28f86d467005a0584d1280b724ab6b04c0c236e201114b4cca3131dc9",
+              "policy.py": "5cab9002fb3cd1df61406afdb09fff049330ea0e87f023928307f76bd21d3f79"
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runs\\spark-holdout-v2-2026-12-23T14-26-47-574Z",
+            "files": {
+              "llama-server.log": "f11c6e481a64952d0f69cca1f4730c65ce328833027ebf7fbd8b4252d93dc985",
+              "predictions.json": "3733be5819609c77018454bad76be6765315ab6649bf5c250654d070ff5ebec3",
+              "raw/H01-request.json": "69e1aaa168cad0d5c6e6ecef9f973498adff35ceee5414268c9361556e50f749",
+              "raw/H01-response.json": "348406cf08f94c8f83e5f38dca08c7fb5c28be59071e3152dbb224ba5cb0fb41",
+              "raw/H02-request.json": "1e52b0b1f2f5aac264ec429cb68095f9f465b7aa96483de0b9e2aa60d2c11507",
+              "raw/H02-response.json": "b3ac1ef590578142a9ab26e053f3505394e005156f805938ef5908ed23b09eab",
+              "raw/H03-request.json": "3750cb1214486f0dde948cd160529d9ac3cee9553f8861fb9ca0af6cb6dada14",
+              "raw/H03-response.json": "b450a02aeaf9b643886564710f5e2b7014d62f88cd21e7fa5a203a0a919214a4",
+              "raw/H04-request.json": "bf0cf434ebdcf59072a4e667b23e966752d73559064b66df8f1133134098ca88",
+              "raw/H04-response.json": "bb8a4991548fb3270f70a651a1c7fad8b8b8eb494f445bd621a21aad18b6adfe",
+              "run-manifest.json": "afba5d1f5ca9b3e633f39ff445500b4d2fe63f94d092e25ce71dc408fe8a8786"
+            }
+          }
+        ],
+        "executor": [
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\skills\\briefgate\\operations.json",
+            "sha256": "c74877b77afebe72c46fab2270ec6323768ab2f2eb3d1aa02fb26c181ee318a2"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\skills\\briefgate\\scripts\\operations.py",
+            "sha256": "323224ab6347eb4710769ec077141b8ff508ac9d386f35a80a82b88f040a1bca"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runtime\\spark-ace-harness\\resources\\python\\execute.py",
+            "sha256": "3dd7d8e2e7c4e91ccc5dfa19ea7cdd3baebbef6da26a5fd9b927ef0147fb8140"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runtime\\spark-ace-harness\\resources\\python\\tabular.py",
+            "sha256": "46b1fa14cfcc20257a5f0805a4e175a71117bf7b69f268427ac4eadb779ad9c7"
+          }
+        ],
+        "operation": "infer",
+        "parameters": {
+          "input": "data\\holdout.json",
+          "model": ".runtime/downloads/Spark-X2.6-1.7B-Q4_K_M.gguf",
+          "runtime": ".runtime/llama-runtime",
+          "source": "src",
+          "output_dir": ".runs/spark-holdout-v2-2026-12-23T14-26-47-574Z"
+        },
+        "mutations": []
+      }
+    },
+    {
+      "result": {
+        "artifacts": [
+          "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\outputs\\spark-holdout-v2-2026-12-23T14-26-47-574Z"
+        ],
+        "case_count": 4,
+        "needs_scope_review": 2,
+        "ready_for_owner_review": 2,
+        "source_kind": "real_local_spark"
+      },
+      "receipt": {
+        "version": 1,
+        "inputs": [
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\data\\holdout.json",
+            "sha256": "6a7f1e40ee8f195082df7994b5b6bb942ca870ac74bebb0a134b3d7bb68592b3"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runs\\spark-holdout-v2-2026-12-23T14-26-47-574Z\\predictions.json",
+            "sha256": "3733be5819609c77018454bad76be6765315ab6649bf5c250654d070ff5ebec3"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\data\\policy.json",
+            "sha256": "73fe12da937cb8dba69f9dade49a74f09b7d0ae4d43f22cdbb6b75e5358d6f4e"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\src",
+            "files": {
+              "infer_local.py": "e348acc28f86d467005a0584d1280b724ab6b04c0c236e201114b4cca3131dc9",
+              "policy.py": "5cab9002fb3cd1df61406afdb09fff049330ea0e87f023928307f76bd21d3f79"
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\outputs\\spark-holdout-v2-2026-12-23T14-26-47-574Z",
+            "files": {
+              "review.csv": "e7bad5261fb92b9e434071aa3e49819d7fe1f8d20d601a3cded3cbe5da2ec6ee",
+              "review.html": "ac66bb9b7a9d397dfbd86b62f0510a33a511a663e9b013c6b57b6549d8cdccdb",
+              "review.json": "e3a1b9bb3769802cc2af62506268c3a82a09281547a1fa35095f0cec784cfab4"
+            }
+          }
+        ],
+        "executor": [
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\skills\\briefgate\\operations.json",
+            "sha256": "c74877b77afebe72c46fab2270ec6323768ab2f2eb3d1aa02fb26c181ee318a2"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\skills\\briefgate\\scripts\\operations.py",
+            "sha256": "323224ab6347eb4710769ec077141b8ff508ac9d386f35a80a82b88f040a1bca"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runtime\\spark-ace-harness\\resources\\python\\execute.py",
+            "sha256": "3dd7d8e2e7c4e91ccc5dfa19ea7cdd3baebbef6da26a5fd9b927ef0147fb8140"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runtime\\spark-ace-harness\\resources\\python\\tabular.py",
+            "sha256": "46b1fa14cfcc20257a5f0805a4e175a71117bf7b69f268427ac4eadb779ad9c7"
+          }
+        ],
+        "operation": "compile_review",
+        "parameters": {
+          "input": "data\\holdout.json",
+          "predictions": ".runs/spark-holdout-v2-2026-12-23T14-26-47-574Z/predictions.json",
+          "policy": "data/policy.json",
+          "source": "src",
+          "output_dir": "outputs/spark-holdout-v2-2026-12-23T14-26-47-574Z"
+        },
+        "mutations": []
+      }
+    },
+    {
+      "result": {
+        "status": "PASS",
+        "verified_cases": 4,
+        "checks": [
+          "IDs and ordering",
+          "CSV row mapping",
+          "draft prices",
+          "owner gate",
+          "consent skips",
+          "escaped HTML material"
+        ]
+      },
+      "receipt": {
+        "version": 1,
+        "inputs": [
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\data\\holdout.json",
+            "sha256": "6a7f1e40ee8f195082df7994b5b6bb942ca870ac74bebb0a134b3d7bb68592b3"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\outputs\\spark-holdout-v2-2026-12-23T14-26-47-574Z",
+            "files": {
+              "review.csv": "e7bad5261fb92b9e434071aa3e49819d7fe1f8d20d601a3cded3cbe5da2ec6ee",
+              "review.html": "ac66bb9b7a9d397dfbd86b62f0510a33a511a663e9b013c6b57b6549d8cdccdb",
+              "review.json": "e3a1b9bb3769802cc2af62506268c3a82a09281547a1fa35095f0cec784cfab4"
+            }
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\src",
+            "files": {
+              "infer_local.py": "e348acc28f86d467005a0584d1280b724ab6b04c0c236e201114b4cca3131dc9",
+              "policy.py": "5cab9002fb3cd1df61406afdb09fff049330ea0e87f023928307f76bd21d3f79"
+            }
+          }
+        ],
+        "outputs": [],
+        "executor": [
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\skills\\briefgate\\operations.json",
+            "sha256": "c74877b77afebe72c46fab2270ec6323768ab2f2eb3d1aa02fb26c181ee318a2"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\skills\\briefgate\\scripts\\operations.py",
+            "sha256": "323224ab6347eb4710769ec077141b8ff508ac9d386f35a80a82b88f040a1bca"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runtime\\spark-ace-harness\\resources\\python\\execute.py",
+            "sha256": "3dd7d8e2e7c4e91ccc5dfa19ea7cdd3baebbef6da26a5fd9b927ef0147fb8140"
+          },
+          {
+            "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runtime\\spark-ace-harness\\resources\\python\\tabular.py",
+            "sha256": "46b1fa14cfcc20257a5f0805a4e175a71117bf7b69f268427ac4eadb779ad9c7"
+          }
+        ],
+        "operation": "verify_delivery",
+        "parameters": {
+          "input": "data\\holdout.json",
+          "report_dir": "outputs/spark-holdout-v2-2026-12-23T14-26-47-574Z",
+          "source": "src"
+        },
+        "mutations": []
+      }
+    }
+  ],
+  "authorizations": [
+    {
+      "at": "2026-12-23T14:26:48.072Z",
+      "tool": "read",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\data\\holdout.json"
+      ],
+      "skill": "briefgate",
+      "operation": "infer"
+    },
+    {
+      "at": "2026-12-23T14:26:48.399Z",
+      "tool": "read",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runtime\\downloads\\Spark-X2.6-1.7B-Q4_K_M.gguf"
+      ],
+      "skill": "briefgate",
+      "operation": "infer"
+    },
+    {
+      "at": "2026-12-23T14:26:50.540Z",
+      "tool": "read",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runtime\\llama-runtime"
+      ],
+      "skill": "briefgate",
+      "operation": "infer"
+    },
+    {
+      "at": "2026-12-23T14:26:52.739Z",
+      "tool": "read",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\src"
+      ],
+      "skill": "briefgate",
+      "operation": "infer"
+    },
+    {
+      "at": "2026-12-23T14:26:56.823Z",
+      "tool": "write",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runs\\spark-holdout-v2-2026-12-23T14-26-47-574Z"
+      ],
+      "skill": "briefgate",
+      "operation": "infer",
+      "confirmation": false
+    },
+    {
+      "at": "2026-12-23T14:27:26.108Z",
+      "tool": "read",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\data\\holdout.json"
+      ],
+      "skill": "briefgate",
+      "operation": "compile_review"
+    },
+    {
+      "at": "2026-12-23T14:27:26.473Z",
+      "tool": "read",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runs\\spark-holdout-v2-2026-12-23T14-26-47-574Z\\predictions.json"
+      ],
+      "skill": "briefgate",
+      "operation": "compile_review"
+    },
+    {
+      "at": "2026-12-23T14:27:26.815Z",
+      "tool": "read",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\data\\policy.json"
+      ],
+      "skill": "briefgate",
+      "operation": "compile_review"
+    },
+    {
+      "at": "2026-12-23T14:27:27.149Z",
+      "tool": "read",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\src"
+      ],
+      "skill": "briefgate",
+      "operation": "compile_review"
+    },
+    {
+      "at": "2026-12-23T14:27:27.551Z",
+      "tool": "write",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\outputs\\spark-holdout-v2-2026-12-23T14-26-47-574Z"
+      ],
+      "skill": "briefgate",
+      "operation": "compile_review",
+      "confirmation": false
+    },
+    {
+      "at": "2026-12-23T14:27:28.462Z",
+      "tool": "read",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\data\\holdout.json"
+      ],
+      "skill": "briefgate",
+      "operation": "verify_delivery"
+    },
+    {
+      "at": "2026-12-23T14:27:28.813Z",
+      "tool": "read",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\outputs\\spark-holdout-v2-2026-12-23T14-26-47-574Z"
+      ],
+      "skill": "briefgate",
+      "operation": "verify_delivery"
+    },
+    {
+      "at": "2026-12-23T14:27:29.235Z",
+      "tool": "read",
+      "targets": [
+        "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\src"
+      ],
+      "skill": "briefgate",
+      "operation": "verify_delivery"
+    },
+    {
+      "at": "2026-12-23T14:27:29.646Z",
+      "tool": "write",
+      "targets": [],
+      "skill": "briefgate",
+      "operation": "verify_delivery",
+      "confirmation": false
+    }
+  ],
+  "status": "PASS",
+  "report": "outputs/spark-holdout-v2-2026-12-23T14-26-47-574Z",
+  "predictions": ".runs/spark-holdout-v2-2026-12-23T14-26-47-574Z/predictions.json"
+}

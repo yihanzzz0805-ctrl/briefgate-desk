@@ -1,0 +1,86 @@
+{
+  "runId": "spark-2026-12-23T14-21-27-463Z",
+  "performed_at_utc": "2026-12-23T14:24:05.188Z",
+  "note": "Intentional artifact/contract failures, not additional model trials. Original real run untouched.",
+  "records": [
+    {
+      "drill": "missing_required_contract_parameter",
+      "expected_failure_observed": true,
+      "actual_error": "Error: {\"error\": \"INVALID_ARGUMENTS\", \"path\": [], \"message\": \"'input' is a required property\"}\r\n"
+    },
+    {
+      "drill": "remove_last_actual_csv_row",
+      "artifact": "outputs/failure-drill-spark-2026-12-23T14-21-27-463Z/corrupted-csv",
+      "expected_failure_observed": true,
+      "actual_error": "Error: {\"error\": \"ValueError\", \"message\": \"CSV IDs or row count differ from input\"}\r\n"
+    },
+    {
+      "drill": "restore_original_artifact_copy",
+      "artifact": "outputs/failure-drill-spark-2026-12-23T14-21-27-463Z/repaired-copy",
+      "recovery": {
+        "result": {
+          "status": "PASS",
+          "verified_cases": 12,
+          "checks": [
+            "IDs and ordering",
+            "CSV row mapping",
+            "draft prices",
+            "owner gate",
+            "consent skips",
+            "escaped HTML material"
+          ]
+        },
+        "receipt": {
+          "version": 1,
+          "inputs": [
+            {
+              "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\data\\briefs.json",
+              "sha256": "561dea74c7541af5d1486c158107366081f047a6e8db70e98f37e6e9c3865d06"
+            },
+            {
+              "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\outputs\\failure-drill-spark-2026-12-23T14-21-27-463Z\\repaired-copy",
+              "files": {
+                "review.csv": "ae41edb0d8df0c3e6f85fb98ca3c59257ee4a7cc2d3b3e1a3d8288d37bda35fb",
+                "review.html": "e6049870d2f7cc0048332b0dffeae08982546ab07ad181c718bd6be170be3249",
+                "review.json": "1aff718c8239d460e78fd480c6d5b7e2ca2704a669d33fb8afb9252baeee6363"
+              }
+            },
+            {
+              "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\src",
+              "files": {
+                "infer_local.py": "2f65fdef164187790f4f9b2e84ccab52781b7d4187dd033b70eca0836472060c",
+                "policy.py": "5cab9002fb3cd1df61406afdb09fff049330ea0e87f023928307f76bd21d3f79"
+              }
+            }
+          ],
+          "outputs": [],
+          "executor": [
+            {
+              "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\skills\\briefgate\\operations.json",
+              "sha256": "c74877b77afebe72c46fab2270ec6323768ab2f2eb3d1aa02fb26c181ee318a2"
+            },
+            {
+              "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\skills\\briefgate\\scripts\\operations.py",
+              "sha256": "323224ab6347eb4710769ec077141b8ff508ac9d386f35a80a82b88f040a1bca"
+            },
+            {
+              "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runtime\\spark-ace-harness\\resources\\python\\execute.py",
+              "sha256": "3dd7d8e2e7c4e91ccc5dfa19ea7cdd3baebbef6da26a5fd9b927ef0147fb8140"
+            },
+            {
+              "path": "E:\\创业\\output\\bounty-round2-20261223\\spark-ppt-brief-checker\\.runtime\\spark-ace-harness\\resources\\python\\tabular.py",
+              "sha256": "46b1fa14cfcc20257a5f0805a4e175a71117bf7b69f268427ac4eadb779ad9c7"
+            }
+          ],
+          "operation": "verify_delivery",
+          "parameters": {
+            "input": "data/briefs.json",
+            "report_dir": "outputs/failure-drill-spark-2026-12-23T14-21-27-463Z/repaired-copy",
+            "source": "src"
+          },
+          "mutations": []
+        }
+      }
+    }
+  ]
+}
